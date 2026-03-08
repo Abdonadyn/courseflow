@@ -1,0 +1,58 @@
+name: courseflow
+description: Personal offline learning platform - turn YouTube playlists into structured offline courses
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.2.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # State Management
+  provider: ^6.1.1
+
+  # Database
+  sqflite: ^2.3.2
+  path: ^1.9.0
+
+  # File System
+  path_provider: ^2.1.2
+  permission_handler: ^11.3.0
+
+  # Video Player
+  video_player: ^2.8.3
+  chewie: ^1.7.4
+
+  # Audio Player
+  just_audio: ^0.9.38
+
+  # Network
+  http: ^1.2.0
+  dio: ^5.4.0
+
+  # UI Components
+  fl_chart: ^0.67.0
+  percent_indicator: ^4.2.3
+  shimmer: ^3.0.0
+  cached_network_image: ^3.3.1
+  lottie: ^3.1.0
+
+  # Utilities
+  shared_preferences: ^2.2.3
+  uuid: ^4.3.3
+  intl: ^0.19.0
+  url_launcher: ^6.2.5
+
+  # Icons
+  cupertino_icons: ^1.0.6
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.1
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/
